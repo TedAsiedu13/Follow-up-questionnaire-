@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Zellco project questions</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2316232e'/%3E%3Cpath d='M16 4v6m0 6v6m0 5v1' stroke='%23f2a900' stroke-width='4'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap">
+      <p class="from">Derso Tech for Zellco (Zenith Logistics)</p>
+      <h1>Zellco project questions</h1>
+      <p class="lede">Your answers help us define the scope of your project. Answer what you can; “not sure” is fine. When you submit, a PDF of your answers downloads for you to send back to us.</p>
+    </div>
+  </header>
+
+  <div class="progress" aria-live="polite">
+    <div class="wrap">
+      <span id="count">0 of 32 answered</span>
+      <span class="road"><span id="bar"></span></span>
+    </div>
+  </div>
+
+  <div class="wrap layout">
+    <nav class="route" aria-label="Sections"><ol id="route"></ol></nav>
+
+    <main>
+      <noscript><p class="sheet">This questionnaire needs JavaScript. Please turn it on and reload.</p></noscript>
+      <form id="form" novalidate autocomplete="off">
+        <section class="sheet">
+          <h2>Your details</h2>
+          <div class="details">
+            <label>Your name <input type="text" name="name" id="name" autocomplete="name"></label>
+            <label>Your role <input type="text" name="role" autocomplete="organization-title"></label>
+            <label>Phone or email <input type="text" name="contact"></label>
+          </div>
+          <p class="error" id="nameError" hidden>Enter your name so we know who answered.</p>
+          <p class="hint">Your answers are saved on this device as you type, so you can close the page and come back.</p>
+        </section>
+
+        <div id="sections"></div>
+
+        <section class="sheet finish" id="finish">
+          <h2>Submit your answers</h2>
+          <div id="blanks" class="notice" hidden>
+            <p id="blanksText"></p>
+            <button type="button" id="anyway" class="primary">Download PDF anyway</button>
+            <button type="button" id="goBlank">Go to the first blank one</button>
+          </div>
+          <button type="submit" id="submit" class="primary">Submit and download PDF</button>
+          <div id="done" class="notice done" hidden tabindex="-1">
+            <p><strong>Your PDF is ready.</strong> Check your Downloads folder for <span id="fileName"></span>, then send it to Derso Tech by WhatsApp or email, with any files we asked for.</p>
+            <button type="button" id="again">Download again</button>
+            <button type="button" id="share" hidden>Share PDF</button>
+          </div>
+          <p class="error" id="pdfError" hidden></p>
+          <button type="button" id="clear" class="link">Clear all answers</button>
+        </section>
+      </form>
+    </main>
+  </div>
+
+  <script src="vendor/jspdf.umd.min.js"></script>
+  <script src="vendor/pdf-fonts.js"></script>
+  <script src="questions.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
